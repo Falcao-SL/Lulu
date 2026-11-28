@@ -1,6 +1,6 @@
 # Status — Lulu
 
-> Atualizado em 2026-11-27.
+> Atualizado em 2026-11-28.
 
 | Campo | Valor |
 |---|---|
@@ -20,14 +20,14 @@
 - Modo bandeja (Menu Bar / Tray Glass) nativo para macOS: execução em segundo plano, popover translúcido, status em tempo real e controle rápido de modelos e servidor.
 - Web Chat local embutido (`/chat`): interface web nativa com streaming de respostas, suporte a Markdown, anexos multimídia (PNG, JPEG, WAV, MP3, FLAC) e histórico persistente em SQLite (`~/.lulu/chats.sqlite3`) com exportação para Markdown.
 - Catálogo de recomendações inteligentes de modelos: sugestões calibradas com base no perfil de hardware do Mac (Apple Silicon vs Intel, quantidade de memória RAM unificada).
-- Busca e gerenciamento avançado de downloads do Hugging Face para `~/models/mlx` e `~/models/gguf`, com fila assíncrona, pausa/retomada e limpeza automática de arquivos parciais (`.incomplete`).
+- Busca e gerenciamento avançado de downloads do Hugging Face para `~/models/mlx` e `~/models/gguf`, com fila assíncrona, pausa/retomada, limpeza automática de arquivos parciais (`.incomplete`) e proteção contra encerramento inesperado em cabeçalhos GGUF malformados.
 - Integração e instalação automatizada de motores de inferência (MLX via `uv`, llama.cpp via Homebrew ou compilado).
 - Servidor local OpenAI-compatible na porta configurável com endpoint `/v1` e chave de acesso gerada no Keychain.
 - Configuração com um clique em clientes locais de IA: OpenCode, Codex, Claude Code, Aider, Zed, Pi e OpenBot Desktop.
 - Monitoramento em tempo real de memória (processo, pesos, cache KV, contexto) e velocidade de geração (tokens por segundo via `/metrics`).
 - Recurso de Purge de memória inativa no macOS com liberação do sistema.
 - Seletor de aparência persistente (Claro, Escuro e Sistema) alinhado ao Design System Lulu (identidade visual verde/menta/marfim).
-- Landing page e documentação em inglês, com vídeos de demonstração interativos (HyperFrames: getting-started, tour, tour-dark).
+- Landing page e documentação abrangente no README e site em inglês, com vídeos de demonstração interativos (HyperFrames: getting-started, tour, tour-dark).
 - Pipeline automatizado de release com empacotamento universal (arm64 e x86_64), assinaturas, notarização da Apple e distribuição via DMG e ZIP.
 - Arquitetura Swift modularizada por recursos (`App`, `Features`, `Infrastructure`, `Shared`).
 
