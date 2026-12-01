@@ -1,7 +1,7 @@
 {
   "version": 1,
   "historyId": "e3ec7fdd-253a-4fdb-9dec-421abf46ee55",
-  "currentRevision": "66ea28ed-cce0-4e0d-aab1-7fc40fe325bf",
+  "currentRevision": "083207b0-b282-4051-a1b0-87c03be172f3",
   "pendingChanges": false,
   "files": {
     "AGENTS.md": {
@@ -21,36 +21,36 @@
       "content": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/7c/7c0434edf842f5b0adee3f6cf307a8e0499fb955e7127b4d99b1039104687071"
     },
     "assets/engines.webp": {
-      "hash": "a5849714480b743adf85a148fc44c5dd9e13e0bcd84c4c613f7b9ffc2ee5cd13",
-      "content": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/a5/a5849714480b743adf85a148fc44c5dd9e13e0bcd84c4c613f7b9ffc2ee5cd13"
+      "hash": "53156d18b42847e6874b55fe7b938e762349dea427e839cba362763c5f4849e5",
+      "content": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/53/53156d18b42847e6874b55fe7b938e762349dea427e839cba362763c5f4849e5"
     },
     "assets/gsap.min.js": {
       "hash": "92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb",
       "content": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/92/92bb9a96476f983d212a2bc4f54c889039c1696dd4461d40a736860938570fbb"
     },
     "assets/models.webp": {
-      "hash": "4933d35d8ebecdf6208af3c6a596e4ded0887b1e8d29c7ff92e2e97dc378d28d",
-      "content": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/49/4933d35d8ebecdf6208af3c6a596e4ded0887b1e8d29c7ff92e2e97dc378d28d"
+      "hash": "e7a2c7f7a866e860ce6de273fdb306d1ea577e95d61e7bf8597a8bdad867a648",
+      "content": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/e7/e7a2c7f7a866e860ce6de273fdb306d1ea577e95d61e7bf8597a8bdad867a648"
     },
     "assets/overview.webp": {
-      "hash": "091de40a7fca1c84d80ff8eef9cb677cbbf95b467d65eca774bb46b17ce06514",
-      "content": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/09/091de40a7fca1c84d80ff8eef9cb677cbbf95b467d65eca774bb46b17ce06514"
+      "hash": "b39ad22099e03b28463b2f60ceb3bc48313f55998973c0c56783d1911e499de2",
+      "content": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/b3/b39ad22099e03b28463b2f60ceb3bc48313f55998973c0c56783d1911e499de2"
     },
     "assets/server.webp": {
-      "hash": "a364768736f91f66551f61d1e326bf97ba54dcab4b9aad7777343882e78399f9",
-      "content": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/a3/a364768736f91f66551f61d1e326bf97ba54dcab4b9aad7777343882e78399f9"
+      "hash": "3c2cf5c1efaf995ca577f58419f503c625a6ac410fbada01d73ba00fce4d475f",
+      "content": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/3c/3c2cf5c1efaf995ca577f58419f503c625a6ac410fbada01d73ba00fce4d475f"
     },
     "hyperframes.json": {
       "hash": "53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50",
       "content": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/53/53dbce1e19aa713cbb12ee0bc4d206143b45ab15e6ffbfcaa8f69572d4d24d50"
     },
     "index.html": {
-      "hash": "b7532e7eb9e3f3661dd69ce768ea8969c5bbb88d7a5c1d2ca5a0abb39893b890",
-      "content": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/b7/b7532e7eb9e3f3661dd69ce768ea8969c5bbb88d7a5c1d2ca5a0abb39893b890"
+      "hash": "c4cb8a863c7af4b9820a403c35715b88f78bb71d61ff88ee6b31dd6512fa6334",
+      "content": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/c4/c4cb8a863c7af4b9820a403c35715b88f78bb71d61ff88ee6b31dd6512fa6334"
     },
     "meta.json": {
-      "hash": "84cd5ca933031054dcb25fcd606330b78e8bf65b8d2de042040b8dc12c443413",
-      "content": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/84/84cd5ca933031054dcb25fcd606330b78e8bf65b8d2de042040b8dc12c443413"
+      "hash": "05f708b123414d1b3670b0dae60ad07a9f1867d15989762c2dcf18235e793fac",
+      "content": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/05/05f708b123414d1b3670b0dae60ad07a9f1867d15989762c2dcf18235e793fac"
     },
     "package.json": {
       "hash": "918c978fdf96a200fe51802b859d3a7af2219184f7d463bab1c2ea765ed4d313",
@@ -74,6 +74,121 @@
         "SPEC.md": {
           "before": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/93/939ad9a523b517f6915d660d5a9c105eb609b2716642e4b56c5b6ca8b613abee",
           "after": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/e2/e2cbb0451bdb77c9854d4b5248478f86c6db18033e169712c655ce87e9162a0e"
+        }
+      }
+    },
+    "128edc66-8a69-494a-becc-ec727b6a5e49": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795721276909,
+      "endedAt": 1795721276935,
+      "files": {
+        "assets/engines.webp": {
+          "before": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/a5/a5849714480b743adf85a148fc44c5dd9e13e0bcd84c4c613f7b9ffc2ee5cd13",
+          "after": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/4a/4a855d2dfd945c0d6d480230da007ee6a0f815cbe5b99a7bbc02013b95be05dc"
+        },
+        "assets/models.webp": {
+          "before": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/49/4933d35d8ebecdf6208af3c6a596e4ded0887b1e8d29c7ff92e2e97dc378d28d",
+          "after": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/77/7747087e18717430ff61204005662fce03974dbd5bc09e0e4fc6e65fcbd5fe6e"
+        },
+        "assets/overview.webp": {
+          "before": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/09/091de40a7fca1c84d80ff8eef9cb677cbbf95b467d65eca774bb46b17ce06514",
+          "after": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/b3/b39ad22099e03b28463b2f60ceb3bc48313f55998973c0c56783d1911e499de2"
+        },
+        "assets/server.webp": {
+          "before": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/a3/a364768736f91f66551f61d1e326bf97ba54dcab4b9aad7777343882e78399f9",
+          "after": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/c3/c359f0e29f3469a7136e310ede15a2a75a4c41a69e0a61870be17d26a639040b"
+        },
+        "assets/tray-dark.webp": {
+          "before": null,
+          "after": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/82/82c95b1dfa50a26461c36df64aab67cfe60b6f3ed961a97169d5edc947e09766"
+        },
+        "index.html": {
+          "before": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/b7/b7532e7eb9e3f3661dd69ce768ea8969c5bbb88d7a5c1d2ca5a0abb39893b890",
+          "after": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/43/4360ddd0aab511e67da9d8a729604f19ac81cca00ff7a823e59c69c93bf6a4ca"
+        },
+        "tour.html": {
+          "before": null,
+          "after": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/38/3862f1e93e24be4d46e1e45df9c6d1263132982340d843e97a8ad801520fd4aa"
+        }
+      }
+    },
+    "dbc7bb5b-9514-4bca-8725-5cc8889a26a9": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795721329407,
+      "endedAt": 1795721331408,
+      "files": {
+        "assets/tray-dark.webp": {
+          "before": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/82/82c95b1dfa50a26461c36df64aab67cfe60b6f3ed961a97169d5edc947e09766",
+          "after": null
+        },
+        "tour.html": {
+          "before": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/38/3862f1e93e24be4d46e1e45df9c6d1263132982340d843e97a8ad801520fd4aa",
+          "after": null
+        }
+      }
+    },
+    "05f3949a-8ebe-4fc1-8b69-63b1d2393523": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795722307766,
+      "endedAt": 1795722309122,
+      "files": {
+        "assets/engines.webp": {
+          "before": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/4a/4a855d2dfd945c0d6d480230da007ee6a0f815cbe5b99a7bbc02013b95be05dc",
+          "after": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/77/778133bdecf165ac1992980950d737212cd1f0f9b3551bd94ac1974d02160ae6"
+        },
+        "assets/models.webp": {
+          "before": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/77/7747087e18717430ff61204005662fce03974dbd5bc09e0e4fc6e65fcbd5fe6e",
+          "after": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/e7/e7a2c7f7a866e860ce6de273fdb306d1ea577e95d61e7bf8597a8bdad867a648"
+        },
+        "assets/server.webp": {
+          "before": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/c3/c359f0e29f3469a7136e310ede15a2a75a4c41a69e0a61870be17d26a639040b",
+          "after": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/3c/3c2cf5c1efaf995ca577f58419f503c625a6ac410fbada01d73ba00fce4d475f"
+        },
+        "index.html": {
+          "before": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/43/4360ddd0aab511e67da9d8a729604f19ac81cca00ff7a823e59c69c93bf6a4ca",
+          "after": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/c4/c4cb8a863c7af4b9820a403c35715b88f78bb71d61ff88ee6b31dd6512fa6334"
+        }
+      }
+    },
+    "005591ed-7816-487a-91ad-85cacf85d8a0": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795722363325,
+      "endedAt": 1795722365327,
+      "files": {
+        "meta.json": {
+          "before": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/84/84cd5ca933031054dcb25fcd606330b78e8bf65b8d2de042040b8dc12c443413",
+          "after": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/05/05f708b123414d1b3670b0dae60ad07a9f1867d15989762c2dcf18235e793fac"
+        }
+      }
+    },
+    "083207b0-b282-4051-a1b0-87c03be172f3": {
+      "actor": {
+        "kind": "outside",
+        "name": "Outside"
+      },
+      "label": "Changed outside the app",
+      "startedAt": 1795722409751,
+      "endedAt": 1795722411263,
+      "files": {
+        "assets/engines.webp": {
+          "before": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/77/778133bdecf165ac1992980950d737212cd1f0f9b3551bd94ac1974d02160ae6",
+          "after": "/Users/iramarfalcao/.cache/hyperframes/history/e3ec7fdd-253a-4fdb-9dec-421abf46ee55/blobs/53/53156d18b42847e6874b55fe7b938e762349dea427e839cba362763c5f4849e5"
         }
       }
     }
