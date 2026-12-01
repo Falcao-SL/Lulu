@@ -718,7 +718,9 @@ final class AppModel: ObservableObject {
             throw LocalChatEndpoint.Failure(message: "The local server model is unavailable. Try again once it is ready.")
         }
         let key = item.engineID == "llama.cpp" ? AccessKeyStore.load() : ""
-        return LocalChatEndpoint(port: currentPort, modelID: modelID, key: key)
+        // MLX servers apply their own output cap when max_tokens is omitted.
+        let maxOutputTokens = item.engineID == "llama.cpp" ? nil : contextLength
+        return LocalChatEndpoint(port: currentPort, modelID: modelID, key: key, maxOutputTokens: maxOutputTokens)
     }
 
     func copyEndpoint() {

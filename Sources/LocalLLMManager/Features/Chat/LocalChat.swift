@@ -72,12 +72,13 @@ struct LocalChatEndpoint: Sendable {
     let port: Int
     let modelID: String
     let key: String
+    let maxOutputTokens: Int?
 
     private struct Request: Encodable {
         let model: String
         let messages: [ChatMessage]
         let stream = true
-        let max_tokens = 512
+        let max_tokens: Int?
     }
 
     private struct Chunk: Decodable {
@@ -125,7 +126,9 @@ struct LocalChatEndpoint: Sendable {
         request.setValue("application/json", forHTTPHeaderField: "Content-Type")
         request.setValue("text/event-stream", forHTTPHeaderField: "Accept")
         if !key.isEmpty { request.setValue("Bearer \(key)", forHTTPHeaderField: "Authorization") }
-        request.httpBody = try JSONEncoder().encode(Request(model: modelID, messages: messages))
+        request.httpBody = try JSONEncoder().encode(
+            Request(model: modelID, messages: messages, max_tokens: maxOutputTokens)
+        )
 
         let config = URLSessionConfiguration.ephemeral
         config.connectionProxyDictionary = [:]
